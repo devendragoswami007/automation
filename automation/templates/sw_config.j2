@@ -1,0 +1,20 @@
+{% for item in config_info%}
+interface {{item.intf_name}}
+description {{item.desc}}
+{% if item["speed"] is defined -%}
+speed {{item.speed}}
+{%endif %}
+{% if item["duplex"] is defined -%}
+duplex {{item.duplex}}
+{%endif %}
+{%endfor%}
+
+
+{#
+{% for item in config_info%}
+interface {{item.intf_name}}
+description {{item.desc}}
+speed {{item.speed}}
+duplex {{item.duplex}}
+{%endfor%}
+#}

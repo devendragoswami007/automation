@@ -1,0 +1,17 @@
+defaults:
+  username: netg
+  device_type: cisco_ios
+
+devices:
+  - name: DL_SW1
+    ip: 192.168.78.10
+    
+
+  - name: HYD_sw2
+    ip: 192.168.78.20
+  
+    
+  - name: AGC_sw3
+    ip: 192.168.78.30
+    
+    

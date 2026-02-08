@@ -1,0 +1,24 @@
+dns_servers:
+  - 8.8.8.8
+  - 1.1.1.1
+
+ntp_servers:
+  - 10.1.1.1
+  - 10.1.1.2
+
+syslog_servers:
+  - 10.2.2.2
+  - 10.2.2.3
+
+snmp:
+  community: public
+  location: DC-Bangalore
+  contact: noc@example.com
+
+interfaces:
+  - name: Ethernet0/1
+    description: Uplink Port
+    vlan: 10
+  - name: Ethernet0/2
+    description: downlink Port
+    vlan: 20

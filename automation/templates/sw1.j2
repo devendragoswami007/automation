@@ -1,0 +1,24 @@
+hostname {{ hostname }}
+
+{% for dns in dns_servers %}
+ip name-server {{ dns }}
+{% endfor %}
+
+{% for ntp in ntp_servers %}
+ntp server {{ ntp }}
+{% endfor %}
+
+{% for syslog in syslog_servers %}
+logging host {{ syslog }}
+{% endfor %}
+
+snmp-server community {{ snmp.community }} RO
+snmp-server location {{ snmp.location }}
+snmp-server contact {{ snmp.contact }}
+
+{% for intf in interfaces %}
+interface {{ intf.name }}
+ description {{ intf.description }}
+ switchport mode access
+ switchport access vlan {{ intf.vlan }}
+{% endfor %}

@@ -1,0 +1,19 @@
+
+{# script with dot notation#}
+{% for item in config_info -%}
+interface {{item.intf_name}}
+description {{item.desc}}
+duplex {{item.duplex}}
+speed {{item.speed}}
+{% endfor -%}
+
+
+{# script without dont notation using access list method #}
+{#
+{% for item in config_info%}
+interface {{item["intf_name"]}}
+description {{item["desc"]}}
+duplex {{item["duplex"]}}
+speed {{item["speed"]}}
+{% endfor %}
+#}

@@ -1,0 +1,12 @@
+- desc: Connected to server windows
+  intf_name: Ethernet0/1
+  # speed: auto
+  # duplex: full
+- desc: Connected to server linux
+  intf_name: Ethernet0/2
+  # speed: auto
+  # duplex: full
+- desc: connected to server unix
+  intf_name: Ethernet0/3
+  # speed: auto
+  # duplex: full

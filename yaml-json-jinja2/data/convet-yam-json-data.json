@@ -1,0 +1,26 @@
+[
+  {
+    "desc": "Connected to server 1",
+    "duplex": "full",
+    "intf_name": "fa0/1",
+    "speed": 1000
+  },
+  {
+    "desc": "Connected to server 2",
+    "duplex": "full",
+    "intf_name": "fa0/2",
+    "speed": 1000
+  },
+  {
+    "desc": "Connected to server 3",
+    "duplex": "full",
+    "intf_name": "fa0/3",
+    "speed": 1000
+  },
+  {
+    "desc": "Connected to server 10",
+    "duplex": "full",
+    "intf_name": "fa0/10",
+    "speed": 1000
+  }
+]

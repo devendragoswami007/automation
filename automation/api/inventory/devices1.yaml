@@ -1,0 +1,12 @@
+- platform: ios
+  hostname: 192.168.78.10
+  username: netg
+  password: netg
+- platform: ios
+  hostname: 192.168.78.20
+  username: netg
+  password: netg
+- platform: ios
+  hostname: 192.168.78.30
+  username: netg
+  password: netg

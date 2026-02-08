@@ -1,0 +1,15 @@
+dns_servers:
+  - 4.4.4.4
+  - 8.8.4.4
+
+ntp_servers:
+  - 192.168.100.10
+  - 192.168.100.11
+
+syslog_servers:
+  - 10.2.2.4
+  - 10.2.2.5
+
+snmp:
+  allowed_versions:
+    - v3

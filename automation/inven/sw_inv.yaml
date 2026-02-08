@@ -1,0 +1,12 @@
+- device_type: cisco_ios
+  host: 192.168.78.10
+  username: netg
+  password: netg
+- device_type: cisco_ios
+  host: 192.168.78.20
+  username: netg
+  password: netg
+- device_type: cisco_ios
+  host: 192.168.78.30
+  username: netg
+  password: netg

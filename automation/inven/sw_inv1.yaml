@@ -1,0 +1,19 @@
+devices:
+  - hostname: DL_SW1
+    device_type: cisco_ios
+    host: 192.168.78.10
+    username: netg
+    password: netg
+
+  - hostname: HYD_sw2
+    device_type: cisco_ios
+    host: 192.168.78.20
+    username: netg
+    password: netg
+    
+  - hostname: AGC_sw3
+    device_type: cisco_ios
+    host: 192.168.78.30
+    username: netg
+    password: netg
+    

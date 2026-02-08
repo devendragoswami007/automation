@@ -1,0 +1,29 @@
+domain_name: corp.local
+
+vlans:
+  - id: 10
+    name: USERS
+  - id: 20
+    name: VOICE
+  - id: 30
+    name: finance
+  - id: 99
+    name: NATIVE
+
+ntp_servers:
+  - 10.1.1.20
+  - 10.1.1.21
+
+syslog_servers:
+  - 10.1.1.10
+
+access_ports_users:
+  range: Et1/0 -3
+  vlan: 10
+
+access_ports_finance:
+  range: Et2/0-3
+  vlan: 30
+uplink_trunk_ports:
+  range: Et0/1-2
+  allowed_vlans: "10,20,30,40,99"
